@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Classes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: kristen ITC, sans-serif;
+            margin: 0;
+            background: #fafafa;
+        }
+
+        header {
+            background: #2d3e50;
+            color: #fff;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        icon {
+      font-size: 1.8em;
+      margin-left: 10px;
+      transition: transform 0.3s ease;
+      user-select: none;
+        }
+      
+    .icon.rotate {
+      transform: rotate(90deg);
+    }
+
+        header .title {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 1rem;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+        .hero {
+            background: #e4ecf7;
+            padding: 2rem 2rem 1rem 2rem;
+            text-align: center;
+         }
+
+        .hero-title {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-info {
+            display: inline-block;
+            background: #fff;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            margin-bottom: 1rem;
+        }
+
+        .hero-extra {
+            display: inline-block;
+            margin-left: 1rem;
+            background: #ffe5cd;
+            color: #c97b17;
+            padding: 0.4rem 1rem;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            vertical-align: super;
+            transition: background 0.2s;
+        }
+
+        .hero-extra:hover {
+            background: #ffd89f;
+        }
+
+        .courses-section {
+            padding: 2rem;
+        }
+
+        .courses-title {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .courses-list {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        .course-card {
+            background: #fff;
+            width: 180px;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            text-align: center;
+            font-size: 1rem;
+            transition: transform 0.2s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px) scale(1.03);
+        }
+
+        .reviews-section {
+            background: #f5f5f5;
+            padding: 1.5rem 2rem;
+        }
+
+        .reviews-title {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .review {
+            font-style: italic;
+            color: #444;
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            background: #00880;
+            color: #fff;
+            padding: 1rem 2rem;
+            margin-top: 2rem;
+        }
+
+        .footer-left {
+            flex: 1;
+        }
+
+        .footer-right {
+            text-align: right;
+        }
+
+        .contact-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .contact-list li {
+            margin-bottom: 0.3rem;
+            color: #fff;
+        }
+
+        .copyright {
+            font-size: 0.95rem;
+            margin-top: 0.5rem;
+            display: block;
+        }
+
+        @media (max-width: 700px) {
+            header, .hero, .courses-section, .reviews-section, footer {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+
+            .courses-list {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .course-card {
+                width: 90%;
+                margin-bottom: 1rem;
+            }
+
+            footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .footer-right {
+                margin-top: 1rem;
+                text-align: left;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJbzajjz2w4IiMd9G8GyeuqG6m4V-BH4ddww&s" alt="logo" class="icon">
+        <div class="title">UnityLearn-Dive into the passion of coding</div>
+        <nav>
+            <a href="#">Sign-in</a>
+            <a href="#">Sign-up</a>
+            <a href="#">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-title">UnityLearn</div>
+        <div class="hero-info">
+            Begin your coding journey today and shape tomorrow!<br>
+            We provide aspirants a perfect platfrom to learn,plan & execute their programs
+        </div>
+
+        <span class="hero-extra" title="About company tie-ups">Sign-Up for free</span>
+    </section>
+    <section class="courses-section">
+        <div class="courses-title">Courses Offered for full-stack aspirant</div>
+        <div class="courses-list">
+            <div class="course-card"> <a href="https://youtu.be/pdPRdhify1Q?feature=shared">C</a></div>
+            <div class="course-card"> <a href="https://youtu.be/ZzaPdXTrSb8?feature=shared">C++</a> </div>
+            <div class="course-card"> <a href="https://youtu.be/A0pu92-pYhE?feature=shared">Java</a></div>
+            <div class="course-card"> <a href="https://youtu.be/kqtD5dpn9C8?feature=shared">Python</a></div>
+            <div class="course-card"> <a href="https://youtu.be/l8DCPaHc5TQ?feature=shared">SQL</a></div>
+            <div class="course-card"> <a href="https://youtu.be/uKwiZkKMz2Q?feature=shared">OOPS</a></div>
+            <div class="course-card"> <a href="https://youtu.be/j5Zsa_eOXeY?feature=shared">DEVOPS</a></div>
+            <div class="course-card"> <a href="https://youtu.be/VaSjiJMrq24?feature=shared">Data-Analytics</a></div>
+            <div class="course-card"> <a href="https://youtu.be/lGKGDxwvrEQ?feature=shared">Web development through HTML & CSS</a></div>
+            <div class="course-card"> <a href="https://youtu.be/OX-iyb-21tk?feature=shared">Advanced Excel</a></div> 
+        </div>
+    </section>
+
+    <section class="reviews-section">
+        <div class="reviews-title">Reviews:</div>
+        <div class="review">"Great platform to learn!"</div>
+        <div class="review">"I like that I can learn at my own pace without pressure.Thank you unitylearn!"</div>
+    </section>
+    <footer>
+        <div class="footer-left">
+            <div>footer</div>
+            <span class="copyright">copyright 2025 &copy;</span>
+        </div>
+        <div class="footer-right">
+            <div>Contact Us:</div>
+            <ul class="contact-list">
+                <li>Email</li>
+                <li>Phone</li>
+                <li>Address</li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
